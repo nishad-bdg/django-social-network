@@ -99,7 +99,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -147,3 +146,5 @@ pip-selfcheck.json
 *.iml
 out
 gen
+config.bat
+node_modules
